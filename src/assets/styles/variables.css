@@ -1,0 +1,68 @@
+:root {
+  --color-primary: #5C109C;
+  --color-primary-light: #7B2FD4;
+  --color-primary-dark: #3D0A6B;
+  --color-accent: #9B4DFF;
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+
+  --gradient-primary: linear-gradient(135deg, #5C109C 0%, #9B4DFF 50%, #5C109C 100%);
+  --gradient-hero: linear-gradient(180deg, rgba(92, 16, 156, 0.15) 0%, transparent 60%);
+  --gradient-glow: radial-gradient(circle, rgba(92, 16, 156, 0.4) 0%, transparent 70%);
+
+  --font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --header-height: 80px;
+  --section-padding: clamp(80px, 12vw, 160px);
+  --container-max: 1280px;
+  --container-padding: clamp(20px, 5vw, 40px);
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 8px 32px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 16px 64px rgba(0, 0, 0, 0.16);
+  --shadow-glow: 0 0 40px rgba(92, 16, 156, 0.3);
+
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-blur: 20px;
+}
+
+[data-theme="dark"] {
+  --bg-primary: #050505;
+  --bg-secondary: #0a0a0a;
+  --bg-tertiary: #111111;
+  --bg-elevated: #1a1a1a;
+  --text-primary: #FFFFFF;
+  --text-secondary: rgba(255, 255, 255, 0.7);
+  --text-muted: rgba(255, 255, 255, 0.45);
+  --border-color: rgba(255, 255, 255, 0.08);
+  --glass-bg: rgba(255, 255, 255, 0.04);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --grid-color: rgba(92, 16, 156, 0.06);
+  --shadow-color: rgba(0, 0, 0, 0.5);
+}
+
+[data-theme="light"] {
+  --bg-primary: #FAFAFA;
+  --bg-secondary: #FFFFFF;
+  --bg-tertiary: #F5F5F5;
+  --bg-elevated: #FFFFFF;
+  --text-primary: #0A0A0A;
+  --text-secondary: rgba(10, 10, 10, 0.7);
+  --text-muted: rgba(10, 10, 10, 0.45);
+  --border-color: rgba(0, 0, 0, 0.08);
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(0, 0, 0, 0.06);
+  --grid-color: rgba(92, 16, 156, 0.04);
+  --shadow-color: rgba(0, 0, 0, 0.08);
+}
